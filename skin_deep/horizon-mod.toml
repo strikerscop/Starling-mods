@@ -1,0 +1,12 @@
+id = "skin_deep"
+name = "Skin Deep"
+version = "1.0.0"
+api = "0.2"
+capabilities = ["registries"]
+
+[native]
+game = "26.3"
+horizon = "0000000000000000000000000000000000000000"
+mixins = "0000000000000000000000000000000000000000"
+
+[dependencies]
